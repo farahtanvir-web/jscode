@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignment - Ms. Sumbul</title>
+    <style>
+        body {
+            background-color: #f4f7f6;
+            color: #2d3748;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid #2b8f77;
+        }
+
+        h1 {
+            color: #0f2d22;
+            font-size: 26px;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #718096;
+            margin-bottom: 30px;
+            font-size: 15px;
+        }
+
+        .console-box {
+            background-color: #1a2421;
+            color: #a3e635;
+            font-family: 'Courier New', Courier, monospace;
+            padding: 25px;
+            border-radius: 8px;
+            font-size: 16px;
+            line-height: 2;
+            box-shadow: inset 0 2px 10px rgba(0,0,0,0.4);
+        }
+
+        .footer-note {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 13px;
+            color: #a0aec0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Bano Qabil JavaScript Assignment</h1>
+        <div class="subtitle">Submission for Instructor Ms. Sumbul Muhammad Saleem</div>
+        
+        <div class="console-box" id="output"></div>
+        
+        <div class="footer-note">Prepared in VS Code • Running Live Javascript Compiler</div>
+    </div>
+
+    <script>
+        const outputDiv = document.getElementById("output");
+        let txt = "";
+
+        txt += "<strong>=== PART 1: BEGINNER LEVEL ===</strong><br>";
+
+        // 1. Print Name
+        let myName = "Farah Tanvir"; 
+        txt += "1. Name: " + myName + "<br>";
+
+        // 2. Add two numbers
+        let num1 = 15, num2 = 10;
+        txt += "2. Addition Result (15 + 10) = " + (num1 + num2) + "<br>";
+
+        // 3. Subtract two numbers
+        let a = 25, b = 7;
+        txt += "3. Subtraction Result (25 - 7) = " + (a - b) + "<br>";
+
+        // 4. Multiply two numbers
+        let x = 6, y = 8;
+        txt += "4. Multiplication Result (6 * 8) = " + (x * y) + "<br>";
+
+        // 5. Divide two numbers
+        let total = 100, parts = 4;
+        txt += "5. Division Result (100 / 4) = " + (total / parts) + "<br><br>";
+
+
+        txt += "<strong>=== PART 2: CONDITIONAL STATEMENTS ===</strong><br>";
+
+        // 6. Check even or odd
+        let checkNum = 14;
+        if (checkNum % 2 === 0) {
+            txt += "6. " + checkNum + " is an Even number.<br>";
+        } else {
+            txt += "6. " + checkNum + " is an Odd number.<br>";
+        }
+
+        // 7. Check if eligible to vote
+        let age = 19;
+        if (age >= 18) {
+            txt += "7. Age " + age + ": Eligible to vote.<br>";
+        } else {
+            txt += "7. Age " + age + ": Not eligible to vote yet.<br>";
+        }
+
+        // 8. Check positive or negative
+        let value = -5;
+        if (value > 0) {
+            txt += "8. " + value + " is a Positive number.<br>";
+        } else if (value < 0) {
+            txt += "8. " + value + " is a Negative number.<br>";
+        } else {
+            txt += "8. The number is zero.<br>";
+        }
+
+        // 9. Check if greater than 100
+        let score = 125;
+        if (score > 100) {
+            txt += "9. " + score + " is greater than 100.<br>";
+        } else {
+            txt += "9. " + score + " is not greater than 100.<br>";
+        }
+
+        // 10. Check if student passed or failed
+        let studentMarks = 45;
+        let passingMarks = 40;
+        if (studentMarks >= passingMarks) {
+            txt += "10. Marks: " + studentMarks + " -> Result: Passed!<br>";
+        } else {
+            txt += "10. Marks: " + studentMarks + " -> Result: Failed.<br>";
+        }
+
+        // Push everything onto the screen
+        outputDiv.innerHTML = txt;
+    </script>
+
+</body>
+</html>
